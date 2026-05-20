@@ -6,7 +6,7 @@
 # others things we can do in this is
 # wee can use both single quote and double quote
 
-name = input("What;s your name ")
+name = input()
 print("hello" , end="???") # this end things tells that we can assign variable in the print statement too and can also use the input too
 print(name)
 
