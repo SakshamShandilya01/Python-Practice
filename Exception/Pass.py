@@ -9,7 +9,7 @@ def get_int():
         return int(input("What's x? "))
 
     except ValueError:
-        pass
+        pass # I’ll write this part later that's what pass mean it helps to run a block if it's empty by not writing anything in it
 
 
 
