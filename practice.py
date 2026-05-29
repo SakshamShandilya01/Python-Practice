@@ -1,6 +1,6 @@
-def two_fer(name):
-    name = input()
-    print(f"One for {name}, one for me.")
+def multiplication(a,b):
+    return a*b
+x = int(input("number1? "))
+y = int(input("number2? "))
 
-to = input()
-two_fer(to)
+print(multiplication(x,y))
